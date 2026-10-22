@@ -7,7 +7,7 @@
 
 ## 💼 Professional Experience
 
-### **AI Researcher** | Rhett | *Mar 2026 – Present* | Remote
+### **AI Engineer** | Rhett | *Mar 2026 – Present* | Remote
 
 ---
 
