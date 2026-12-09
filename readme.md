@@ -6,7 +6,7 @@
 [![PyPI](https://img.shields.io/badge/PyPI-HackathonToolkit-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/HackathonToolkit/)
 [![Email](https://img.shields.io/badge/Email-vinayhipparge15%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vinayhipparge15@gmail.com)
 
-**AI Engineer with nearly 3 years across LLM, Generative AI and Agentic AI** — building production RAG systems, multi-agent platforms, and voice & browser agents for clients in the UK and India. Awarded in 5 hackathons hosted by private multinationals and Government of India organisations.
+**AI Engineer with 3 years across LLM, Generative AI and Agentic AI** — building production RAG systems, multi-agent platforms, and voice & browser agents for clients in the UK and India. Awarded in 5 hackathons hosted by private multinationals and Government of India organisations.
 
 **Location:** Solapur, India | Open to Relocation & Remote
 **Email:** [vinayhipparge15@gmail.com](mailto:vinayhipparge15@gmail.com) | **[Portfolio](https://vinay152003.github.io/portfolio)** | **[LinkedIn](https://www.linkedin.com/in/vinay-hipparge/)** | **[GitHub](https://github.com/Vinay152003)**
