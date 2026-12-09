@@ -21,7 +21,7 @@
 - **[Stanford NLP — DSPy](https://github.com/stanfordnlp/dspy)** — contributor, 2026
 - **[GitHub — RFC 9207 OAuth breaking change](https://github.com/orgs/community/discussions/192143)** — reported and resolved a global "Sign in with GitHub" authentication failure that broke third-party logins across NextAuth, oauth2-proxy and Spring Security, April 2026
 
-### 📦 [HackathonToolkit](https://github.com/Vinay152003/Hackathon-Toolkit) — open-source Python library
+### 📦 Creator of [HackathonToolkit](https://github.com/Vinay152003/Hackathon-Toolkit) — open-source Python library
 [![PyPI version](https://img.shields.io/pypi/v/HackathonToolkit?style=flat-square&color=3775A9)](https://pypi.org/project/HackathonToolkit/)
 [![Downloads](https://static.pepy.tech/badge/hackathontoolkit)](https://pepy.tech/projects/hackathontoolkit)
 
