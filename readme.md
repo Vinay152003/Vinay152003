@@ -19,14 +19,14 @@
 - **[OpenEuroLLM](https://github.com/OpenEuroLLM)** — contributor to the EU-funded open European LLM initiative, 2026
 - **[Meta AI — FAISS](https://github.com/facebookresearch/faiss)** — contributor, 2026
 - **[Stanford NLP — DSPy](https://github.com/stanfordnlp/dspy)** — contributor, 2026
-- **GitHub** — reported and resolved a global "Sign in with GitHub" authentication failure affecting third-party logins, 2026
+- **[GitHub — RFC 9207 OAuth breaking change](https://github.com/orgs/community/discussions/192143)** — reported and resolved a global "Sign in with GitHub" authentication failure that broke third-party logins across NextAuth, oauth2-proxy and Spring Security, April 2026
 
 ### 📦 [HackathonToolkit](https://github.com/Vinay152003/Hackathon-Toolkit) — open-source Python library
 [![PyPI version](https://img.shields.io/pypi/v/HackathonToolkit?style=flat-square&color=3775A9)](https://pypi.org/project/HackathonToolkit/)
-[![Downloads](https://img.shields.io/pypi/dm/HackathonToolkit?style=flat-square&color=success)](https://pypi.org/project/HackathonToolkit/)
+[![Downloads](https://static.pepy.tech/badge/hackathontoolkit)](https://pepy.tech/projects/hackathontoolkit)
 
 Utilities for project setup, API interaction, data handling, ML, visualisation and deployment — built to accelerate hackathon projects.
-**20,000+ downloads globally** | [PyPI](https://pypi.org/project/HackathonToolkit/) · [Repository](https://github.com/Vinay152003/Hackathon-Toolkit)
+**21,900+ downloads globally** | [PyPI](https://pypi.org/project/HackathonToolkit/) · [Download stats](https://pepy.tech/projects/hackathontoolkit) · [Repository](https://github.com/Vinay152003/Hackathon-Toolkit)
 
 ---
 
@@ -84,7 +84,7 @@ Candidate/client discovery → Email/WhatsApp/Call outreach → LLM interview ag
 ---
 
 ### **Independent AI Engineer** | Self-directed R&D | *Jan 2024 – Feb 2025* | Solapur, India
-- Built **CryptoTrace** (below) and **[HackathonToolkit](https://github.com/Vinay152003/Hackathon-Toolkit)**, the open-source Python library now at 20,000+ PyPI downloads
+- Built **CryptoTrace** (below) and **[HackathonToolkit](https://github.com/Vinay152003/Hackathon-Toolkit)**, the open-source Python library now at [21,900+ PyPI downloads](https://pepy.tech/projects/hackathontoolkit)
 
 ---
 
@@ -100,10 +100,30 @@ Autonomous AI agent crawling the dark web + GNN-based forensic analysis, combini
 
 ---
 
-### **SalesAgent AI** | [▶ Watch Demo](https://youtu.be/NS7Xp1sFOnk?si=pQNe9ppdrUe9-kyW)
-Production sales agent ([Claude](https://www.anthropic.com/claude) + Web Search + Vector Search)
-- **4× lead conversion** | 100+ campaigns | 2,000+ companies
-- 90% manual effort reduction
+### **[Houdiny AI](https://github.com/Vinay152003/houdiny-ai)** — B2B Outbound Sales Agent on a Custom MCP Server | [▶ Watch Demo](https://youtu.be/ZBuo-PCGuc8?si=XMRKOSMoC2gaX-j9)
+AI-powered B2B outreach agent built on a **custom MCP server written from scratch** (JSON-RPC 2.0, no SDK), with [Claude](https://www.anthropic.com/claude) as the orchestrator.
+
+- Add a lead to the dashboard → Claude writes and sends a personalised email + WhatsApp message
+- On reply, Claude qualifies the lead (channels, target country, lead volume) and sends a Calendly booking link automatically
+- **11 MCP tools** for lead management, outreach, conversation history and campaign stats
+- Email replies auto-detected every 30s; instant WhatsApp responses via Twilio webhook; live dashboard with no page refresh
+- Lead pipeline tracked through Not Sent → Contacted → Replied → Interested → Booked
+- **Tech:** Python 3.11, Flask, SQLite + SQLAlchemy, Claude, custom MCP server, Gmail SMTP/IMAP, Twilio (WhatsApp), ngrok, Bootstrap 5, Jinja2 | MIT licensed
+
+---
+
+### **SalesAgent AI** — Personalised Cold Outreach at Scale | [▶ Watch Demo](https://youtu.be/NS7Xp1sFOnk?si=HXbZf4AJaz7GGkF9)
+Production sales agent ([Claude](https://www.anthropic.com/claude) + Web Search + Vector Search) — a working version tailored for Azentic AI was **built in roughly 8 minutes using [Claude Code](https://claude.com/claude-code)**.
+
+- Researches each target company, then generates highly personalised cold emails from that research
+- Built-in CRM for lead management; bulk campaigns via **Excel import** — upload the sheet and the agent ingests, structures and triggers the full downstream workflow with no manual effort
+- Replaces the manual per-company research and one-by-one email writing that caps a human rep's scale, generating and sending personalised outreach across thousands of prospects
+- **4× lead conversion** | 100+ campaigns | 2,000+ companies | 90% manual effort reduction
+
+---
+
+### **Real-Estate Lead Triage Engine** | [▶ Watch Demo](https://youtu.be/P_couMKwERw?si=bglBKIY98mZc6csZ)
+Inbound lead-triage and instant-response engine for a real-estate agency — classifies and routes incoming enquiries and responds immediately, so no lead sits waiting.
 
 ---
 
@@ -114,6 +134,9 @@ Voice scheduling agent ([Next.js](https://nextjs.org/), [VAPI](https://vapi.ai/)
 ---
 
 ## 🎓 Education
+
+**M.Tech — Artificial Intelligence & Data Science**
+Indian Institute of Technology Patna (IIT Patna), Bihar, India
 
 **B.Tech — Artificial Intelligence & Data Science**
 N.K. Orchid College of Engineering & Technology, Solapur, India | *Dec 2021 – Jun 2025*
@@ -134,35 +157,35 @@ N.K. Orchid College of Engineering & Technology, Solapur, India | *Dec 2021 – 
 
 • **Languages & Core:** Python, SQL, JavaScript, TypeScript, Java, Solidity, HTML, CSS
 
-• **LLMs & AI Agents:** Claude (Opus 5.5, Sonnet 5.5, Haiku 5.5), GPT-5, Llama 3, Mistral, Qwen, [LangChain](https://github.com/langchain-ai/langchain), [LangGraph](https://github.com/langchain-ai/langgraph), LangSmith, [CrewAI](https://github.com/crewAIInc/crewAI), [MCP](https://modelcontextprotocol.io/), Multi-Agent Systems, Agent Orchestration, Tool Calling, Function Calling, Structured Outputs, Prompt Engineering, Long-Context Architecture, LLMOps
+• **LLMs & AI Agents:** Claude (Opus 5.5, Sonnet 5.5, Haiku 5.5), GPT-5, Llama 3, Mistral, Qwen, [LangChain](https://github.com/langchain-ai/langchain), [LangGraph](https://github.com/langchain-ai/langgraph), LangSmith, [CrewAI](https://github.com/crewAIInc/crewAI), [MCP](https://modelcontextprotocol.io/), Custom MCP Server Development, JSON-RPC 2.0, Multi-Agent Systems, Agent Orchestration, Tool Calling, Function Calling, Structured Outputs, Prompt Engineering, Long-Context Architecture, [OpenAI Code Interpreter](https://platform.openai.com/docs/assistants/tools/code-interpreter), LLMOps
 
 • **LLM Engineering & Fine-tuning:** LoRA, QLoRA, [PEFT](https://github.com/huggingface/peft), Model Quantisation, GGUF, [vLLM](https://github.com/vllm-project/vllm), Model Serving, LLM Inference & Inference Optimization, On-premises LLM Deployment, [Unsloth](https://github.com/unslothai/unsloth), [Axolotl](https://github.com/axolotl-ai-cloud/axolotl), [DeepSpeed](https://github.com/deepspeedai/DeepSpeed), CUDA
 
-• **RAG & Information Retrieval:** RAG Architecture, Graph RAG, Agentic RAG, Semantic Search, Hybrid Search, Vector Search, Vector Embeddings, Document Chunking, Re-ranking, Retrieval Optimisation, Knowledge Graphs, BM25
+• **RAG & Information Retrieval:** RAG Architecture, Graph RAG, Agentic RAG, Retrieval-Grounded Question Answering, Semantic Search, Hybrid Search, Vector Search, Vector Embeddings, Embeddings, Document Chunking, Re-ranking, Retrieval Optimisation, Large-Scale Corpus Indexing, Domain-Specific RAG, Human-in-the-Loop Validation, Knowledge Graphs, BM25
 
 • **Vector & Graph Databases:** [pgvector](https://github.com/pgvector/pgvector), [FAISS](https://github.com/facebookresearch/faiss), [ChromaDB](https://www.trychroma.com/), [Pinecone](https://www.pinecone.io/), [Neo4j](https://neo4j.com/), [Elasticsearch](https://www.elastic.co/elasticsearch)
 
 • **Machine Learning & Deep Learning:** [PyTorch](https://pytorch.org/), [TensorFlow](https://www.tensorflow.org/), [Transformers](https://github.com/huggingface/transformers), [Hugging Face](https://huggingface.co/), BERT, ViT, CLIP, BLIP, CNNs, RNNs, GNNs, YOLO, [OpenCV](https://opencv.org/), [scikit-learn](https://scikit-learn.org/), [Sentence Transformers](https://www.sbert.net/), Transfer Learning, MLOps, A/B Testing
 
-• **NLP, Document AI & Voice:** NLP, [spaCy](https://spacy.io/), [Presidio](https://github.com/microsoft/presidio) NER, OCR ([Tesseract](https://github.com/tesseract-ocr/tesseract)), Document Processing, Document Understanding, Information Extraction, Resume Parsing, Speech AI, Conversational AI, [VAPI](https://vapi.ai/) (WebRTC), [Deepgram](https://deepgram.com/) Nova 3 (STT), [ElevenLabs](https://elevenlabs.io/) (TTS), OpenAI Vision API, Claude Vision
+• **NLP, Document AI & Voice:** NLP, [spaCy](https://spacy.io/), [Presidio](https://github.com/microsoft/presidio) NER, OCR ([Tesseract](https://github.com/tesseract-ocr/tesseract)), Document Processing, Document Understanding, Information Extraction, Resume Parsing, Voice Agents, Speech AI, Conversational AI, Text-to-Speech, Speech-to-Text, [VAPI](https://vapi.ai/) (WebRTC), [Deepgram](https://deepgram.com/) Nova 3 (STT), [ElevenLabs](https://elevenlabs.io/) (TTS), OpenAI Vision API, Claude Vision
 
-• **Browser & Workflow Automation:** Browser Agents, [Playwright](https://playwright.dev/), [Selenium](https://www.selenium.dev/), Web Scraping, CAPTCHA Handling, Workflow Automation, CRM Automation, [n8n](https://n8n.io/), [Make.com](https://www.make.com/), [Composio](https://composio.dev/), PhantomBuster
+• **Browser & Workflow Automation:** Browser Agents, Browser Automation, [Playwright](https://playwright.dev/), [Selenium](https://www.selenium.dev/), Web Scraping, CAPTCHA Handling, Workflow Automation, CRM Automation, [n8n](https://n8n.io/), [Make.com](https://www.make.com/), [Composio](https://composio.dev/), PhantomBuster
 
-• **Backend & APIs:** [FastAPI](https://fastapi.tiangolo.com/), [Django](https://www.djangoproject.com/), [Flask](https://flask.palletsprojects.com/), [Next.js](https://nextjs.org/), [React.js](https://react.dev/), [Node.js](https://nodejs.org/), Express.js, REST APIs, WebSockets, Webhooks, Microservices, API Gateway
+• **Backend & APIs:** [FastAPI](https://fastapi.tiangolo.com/), [Django](https://www.djangoproject.com/), [Flask](https://flask.palletsprojects.com/), [Next.js](https://nextjs.org/), [React.js](https://react.dev/), [Node.js](https://nodejs.org/), Express.js, [Jinja2](https://jinja.palletsprojects.com/), [Bootstrap 5](https://getbootstrap.com/), REST APIs, WebSockets, Webhooks, HTTP, API Integration, Microservices, API Gateway, [ngrok](https://ngrok.com/)
 
-• **Databases & Data Management:** [PostgreSQL](https://www.postgresql.org/), MySQL, [MongoDB](https://www.mongodb.com/), [Redis](https://redis.io/), [Supabase](https://supabase.com/), Data Warehousing, Data Pipeline Architecture, [Celery](https://docs.celeryq.dev/), RabbitMQ
+• **Databases & Data Management:** [PostgreSQL](https://www.postgresql.org/), MySQL, [MongoDB](https://www.mongodb.com/), [Redis](https://redis.io/), [Supabase](https://supabase.com/), SQLite, [SQLAlchemy](https://www.sqlalchemy.org/), Data Warehousing, Data Pipeline Architecture, [Celery](https://docs.celeryq.dev/), RabbitMQ
 
-• **Cloud & DevOps:** [AWS](https://aws.amazon.com/) (EC2, S3, Lambda, RDS), [Google Cloud](https://cloud.google.com/) (TPU/GPU), [Docker](https://www.docker.com/), [Kubernetes](https://kubernetes.io/), CI/CD, [GitHub Actions](https://github.com/features/actions), [Vercel](https://vercel.com/), [Grafana](https://grafana.com/), [Prometheus](https://prometheus.io/), Git, Python Packaging, [PyPI](https://pypi.org/), Infrastructure as Code
+• **Cloud & DevOps:** [AWS](https://aws.amazon.com/) (EC2, S3, Lambda, RDS), [Google Cloud](https://cloud.google.com/) (TPU/GPU), [Docker](https://www.docker.com/), [Kubernetes](https://kubernetes.io/), CI/CD, [GitHub Actions](https://github.com/features/actions), [Vercel](https://vercel.com/), [Grafana](https://grafana.com/), [Prometheus](https://prometheus.io/), Git, Python Packaging, [PyPI](https://pypi.org/), MLOps Pipelines, Infrastructure as Code
 
-• **Platform Integrations:** [HubSpot](https://www.hubspot.com/), [Apollo](https://www.apollo.io/), [Clay](https://www.clay.com/), Lusha, [Twilio](https://www.twilio.com/), WhatsApp Business API, [SendGrid](https://sendgrid.com/), Email APIs, Cron Scheduling
+• **Platform Integrations:** [HubSpot](https://www.hubspot.com/), [Apollo](https://www.apollo.io/), [Clay](https://www.clay.com/), Lusha, [Twilio](https://www.twilio.com/), WhatsApp Business API, [SendGrid](https://sendgrid.com/), Email APIs, Gmail SMTP/IMAP, [Calendly](https://calendly.com/), Cron Scheduling
 
 • **Evaluation & Observability:** [Langfuse](https://langfuse.com/), [LangSmith](https://www.langchain.com/langsmith) Evals, [DeepEval](https://github.com/confident-ai/deepeval), ROUGE, BLEU, Perplexity, [Pytest](https://docs.pytest.org/), Unit & Integration Testing, Performance Benchmarking
 
 • **Data Science & Analytics:** [Pandas](https://pandas.pydata.org/), [NumPy](https://numpy.org/), Matplotlib, Seaborn, [Plotly](https://plotly.com/), [Jupyter](https://jupyter.org/), Data Visualization, Statistical Analysis
 
-• **Blockchain & Security:** [Web3.py](https://web3py.readthedocs.io/), [Etherscan API](https://docs.etherscan.io/), [Tor](https://www.torproject.org/), Onion Routing, OSINT ([Maltego](https://www.maltego.com/), [Shodan](https://www.shodan.io/)), Blockchain Forensics, GNN-based Transaction Analysis
+• **Blockchain & Security:** [Web3.py](https://web3py.readthedocs.io/), [Etherscan API](https://docs.etherscan.io/), [Tor](https://www.torproject.org/), Onion Routing, OSINT ([Maltego](https://www.maltego.com/), [Shodan](https://www.shodan.io/)), Blockchain Forensics, GNN-based Transaction Analysis, Crypto Portfolio Analysis
 
-• **AI Development Tools:** [Claude Code](https://claude.com/claude-code), [Cursor](https://cursor.com/), OpenAI Codex, [GitHub Copilot](https://github.com/features/copilot)
+• **AI Development Tools:** [Claude Code](https://claude.com/claude-code), [Cursor](https://cursor.com/), OpenAI Codex, [GitHub Copilot](https://github.com/features/copilot), LLM Development Environments
 
 • **Specialised Domains:** Legal AI, Healthcare AI, Recruitment AI, Telecom Automation, Renewable Energy, Blockchain Analytics, OSINT
 
